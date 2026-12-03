@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#hero">My Portfolio</a>
+
+        <nav class="nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-text">
+                <p class="welcome">Hello, I am</p>
+                <h1>Vanshaj Bhatnagar <span>Full Stack Developer</span></h1>
+                <p class="hero-description">
+                    I build clean, responsive and user-friendly websites.
+                </p>
+                <a class="button" href="#projects">View My Work</a>
+            </div>
+
+            <div class="profile-image" aria-label="Profile illustration">
+                <div class="portrait">
+                    <div class="hair"></div>
+                    <div class="face">
+                        <span class="eye eye-left"></span>
+                        <span class="eye eye-right"></span>
+                        <span class="mouth"></span>
+                    </div>
+                    <div class="shirt">
+                        <span class="tie"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a beginner web developer who enjoys learning HTML, CSS and modern
+                web design. My goal is to create websites that are attractive, easy to
+                use and accessible on every device.
+            </p>
+        </section>
+
+        <section class="section" id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3>HTML</h3>
+                    <p>Semantic structure</p>
+                </article>
+                <article class="skill-card">
+                    <h3>CSS</h3>
+                    <p>Responsive design</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-friendly layouts</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-visual project-one">01</div>
+                    <h3>Project One</h3>
+                    <p>A responsive restaurant website built with HTML and CSS.</p>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual project-two">02</div>
+                    <h3>Project Two</h3>
+                    <p>A modern product landing page with a clean layout.</p>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual project-three">03</div>
+                    <h3>Project Three</h3>
+                    <p>A personal blog design that works on mobile and desktop.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <h2>Contact Me</h2>
+            <form class="contact-form">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name">
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Enter your message"></textarea>
+
+                <button class="button" type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
